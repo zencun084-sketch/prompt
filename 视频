@@ -1,5 +1,6 @@
 Codex + Seedance 工作流详解（Claude Code 协同版）
-这套工作流通过 Claude Code（总导演）+ Codex（原画师）+ Seedance（动画师）+ ffmpeg/Python 的分工协作，实现从想法到成片的全流程，核心是“把错误挡在花钱之前”以降低抽卡率并控制成本 
+这套工作流通过 Claude Code（总导演）+ Codex（原画师）+ Seedance（动画师）+ ffmpeg/Python 的分工协作，实
+现从想法到成片的全流程，核心是“把错误挡在花钱之前”以降低抽卡率并控制成本 
 
 一、工具分工
 Claude Code（或 Codex CLI）：总导演，负责写故事、分镜、提示词、调用其他模型、抽帧质检、编写后期脚本 
